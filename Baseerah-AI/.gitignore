@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Notebooks
+**/.ipynb_checkpoints/
+# Streamlit
+.streamlit/secrets.toml
+# Data and model artifacts
+data/images/*
+!data/images/.gitkeep
+data/datasets/*
+!data/datasets/.gitkeep
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.engine
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
