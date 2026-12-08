@@ -4,6 +4,8 @@ opencv-python==5.1.0.95
 streamlit==1.68.0
 numpy==2.5.5
 matplotlib==3.11.2
+google-genai>=1.0.0,<2.0.0
+python-dotenv>=1.0.0,<2.0.0
 
 # Installed as Ultralytics-compatible dependencies
 torch==2.15.0
